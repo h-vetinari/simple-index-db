@@ -203,3 +203,9 @@ def show_free_threaded():
         if all([pypi_pkg in pkgs for pypi_pkg in pypi_pkgs]):
             ready_packages.append(conda_pkg)
     print("\n".join(sorted(ready_packages)))
+
+def main() -> None:
+    app()
+
+if __name__ == "__main__":
+    main()
